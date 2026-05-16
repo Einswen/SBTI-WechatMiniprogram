@@ -1,22 +1,66 @@
-<view class="container text-center">
-  <view class="mt-60">
-    <text class="font-xl font-bold color-primary">你的SUSTI结果</text>
+<view class="page-shell result-shell">
+  <view class="ambient ambient-one"></view>
+  <view class="ambient ambient-two"></view>
+  <view class="ambient ambient-three"></view>
+
+  <view class="hero-result card">
+    <view class="eyebrow">你的 SUSTI 类型是</view>
+    <view class="result-name">{{result.name}}</view>
+    <view class="result-code en-copy" style="color: {{result.accent}};">{{result.code}}</view>
+    <image class="result-image" src="{{result.image}}" mode="widthFix"></image>
+    <view class="result-quote">{{result.quote}}</view>
   </view>
 
-  <!-- 人格图片展示 -->
-  <view class="mt-40">
-    <image src="{{result.img}}" mode="widthFix" style="width: 600rpx; border-radius: 20rpx;"></image>
+  <view class="summary-card card">
+    <view class="summary-top">
+      <view>
+        <view class="summary-label">你的主类型</view>
+        <view class="summary-main">{{result.code}}（{{result.name}}）</view>
+      </view>
+      <view class="match-pill" style="color: {{result.accent}}; background: {{result.surface}};">匹配度 {{result.matchPercent}}%</view>
+    </view>
+
+    <view class="hit-pill">精准命中 {{result.hitCount}} / {{result.totalQuestions}} 个校园场景</view>
+    <view class="summary-desc">{{result.description}}</view>
+
+    <view class="keyword-row">
+      <view class="keyword-chip" wx:for="{{result.keywords}}" wx:key="*this">{{item}}</view>
+    </view>
   </view>
 
-  <view class="result-card mt-40">
-    <view class="type-name">{{result.name}}</view>
-    <view class="type-code">{{result.code}}</view>
-    <view class="type-rare">{{result.rare}}</view>
-    <view class="type-desc mt-40">{{result.desc}}</view>
-    <view class="type-score mt-20">总分：{{result.score}}</view>
+  <view class="detail-card card">
+    <view class="section-title">这些选择很像你</view>
+
+    <view class="echo-item" wx:for="{{result.sceneEchoes}}" wx:key="*this">
+      <view class="echo-dot"></view>
+      <view class="echo-text">{{item}}</view>
+    </view>
   </view>
 
-  <view class="mt-80">
-    <button class="btn-primary" bindtap="restart">重新测试</button>
+  <view class="habit-card card">
+    <view class="section-title">你的科大日常</view>
+
+    <view class="habit-item" wx:for="{{result.habits}}" wx:key="*this">{{item}}</view>
   </view>
+
+  <view class="match-card card">
+    <view class="section-title">可能的副人格</view>
+
+    <view class="match-item" wx:for="{{result.topMatches}}" wx:key="id">
+      <view class="match-head">
+        <view>
+          <view class="match-name">{{item.name}}</view>
+          <view class="match-code en-copy">{{item.code}}</view>
+        </view>
+        <view class="match-score" style="color: {{item.accent}};">{{item.percent}}%</view>
+      </view>
+
+      <view class="match-track">
+        <view class="match-fill" style="width: {{item.percent}}%; background: {{item.accent}};"></view>
+      </view>
+    </view>
+  </view>
+
+  <view class="page-note">SUSTI 根据答题倾向生成，适合图一乐，也欢迎你把这个结果页带进公众号选题里。</view>
+  <button class="primary-btn result-btn" bindtap="restart">再测一次</button>
 </view>

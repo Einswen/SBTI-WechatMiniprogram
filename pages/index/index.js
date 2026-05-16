@@ -1,13 +1,33 @@
-// pages/index/index.js
+const { personalityTypes, questionList } = require("../../data/susti");
+
 Page({
-  data: {},
+  data: {
+    questionCount: 0,
+    previewTypes: []
+  },
 
-  onLoad() {},
+  onLoad() {
+    const types = personalityTypes;
+    const previewOrder = [0, 1, 3, 5, 6, 11];
 
-  // 修复：确保方法挂载到 Page 实例上，缩进与 onLoad 保持一致
+    this.setData({
+      questionCount: questionList.length,
+      previewTypes: previewOrder
+        .map((index) => types[index])
+        .filter(Boolean)
+    });
+  },
+
   startTest() {
     wx.navigateTo({
       url: "/pages/test/test"
     });
+  },
+
+  onShareAppMessage() {
+    return {
+      title: "测测你的 SUSTI 科大人格",
+      path: "/pages/index/index"
+    };
   }
 });

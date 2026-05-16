@@ -1,33 +1,45 @@
-<!--pages/test/test.wxml-->
-<view class="container">
-  <!-- 进度条 -->
-  <view class="progress-container mt-40">
+<view class="page-shell test-shell">
+  <view class="ambient ambient-one"></view>
+  <view class="ambient ambient-two"></view>
+  <view class="ambient ambient-three"></view>
+
+  <view class="progress-card card">
+    <view class="progress-top">
+      <view>
+        <view class="eyebrow">QUESTION {{displayIndex}}</view>
+        <view class="scene-title">{{currentQuestion.scene}}</view>
+      </view>
+      <view class="progress-count">{{displayIndex}} / {{totalCount}}</view>
+    </view>
+
     <view class="progress-bar">
       <view class="progress-fill" style="width: {{progress}}%;"></view>
     </view>
-    <view class="progress-text">{{currentIndex}}/{{totalCount}}</view>
   </view>
 
-  <!-- 题目区域 -->
-  <view class="question-container mt-60">
-    <text class="font-lg font-bold">{{currentQuestion.title}}</text>
+  <view class="question-card card">
+    <view class="question-title">{{currentQuestion.title}}</view>
+    <view class="question-tip">{{currentQuestion.tip}}</view>
+
+    <view class="option-list">
+      <button
+        class="{{item.className}}"
+        wx:for="{{currentQuestion.options}}"
+        wx:key="index"
+        data-index="{{item.index}}"
+        bindtap="selectOption"
+      >
+        <view class="option-mark">{{item.label}}</view>
+        <view class="option-copy">
+          <view class="option-title">{{item.text}}</view>
+          <view class="option-desc">{{item.desc}}</view>
+        </view>
+      </button>
+    </view>
   </view>
 
-  <!-- 选项区域 -->
-  <view class="options-container mt-60">
-    <button 
-      class="option-btn" 
-      wx:for="{{currentQuestion.options}}" 
-      wx:key="index"
-      data-score="{{item.score}}"
-      bindtap="selectOption"
-    >
-      {{item.text}}
-    </button>
-  </view>
-
-  <!-- 跳过按钮 -->
-  <view class="mt-40 text-center">
-    <text class="skip-btn" bindtap="skipQuestion">跳过本题</text>
+  <view class="test-footer">
+    <button class="ghost-btn prev-btn" bindtap="goPrev" disabled="{{isPrevDisabled}}">上一题</button>
+    <view class="footer-tip">点击选项自动进入下一题，可返回修改。</view>
   </view>
 </view>

@@ -5,11 +5,11 @@
     "pages/result/result"
   ],
   "window": {
-    "navigationBarBackgroundColor": "#4096ff",
-    "navigationBarTitleText": "校园SUSTI人格测试",
-    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#EEF8F1",
+    "navigationBarTitleText": "SUSTI 校园人格测试",
+    "navigationBarTextStyle": "black",
     "backgroundTextStyle": "light",
-    "backgroundColor": "#f0f8ff"
+    "backgroundColor": "#EEF8F1"
   },
   "sitemapLocation": "sitemap.json",
   "style": "v2"

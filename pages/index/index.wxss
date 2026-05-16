@@ -1,10 +1,69 @@
-/**index.wxss**/
-page {
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
+.index-shell {
+  padding-top: 42rpx;
 }
-.scrollarea {
-  flex: 1;
-  overflow-y: hidden;
+
+.hero-card {
+  padding: 44rpx 36rpx 40rpx;
+}
+
+.hero-title {
+  margin-top: 18rpx;
+  font-size: 54rpx;
+  line-height: 1.22;
+  font-weight: 700;
+  color: #213128;
+}
+
+.hero-desc {
+  margin-top: 20rpx;
+  font-size: 28rpx;
+  line-height: 1.78;
+  color: #60746a;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 24rpx;
+}
+
+.meta-pill {
+  margin-right: 16rpx;
+  margin-bottom: 14rpx;
+  padding: 12rpx 20rpx;
+  border-radius: 999rpx;
+  background: #eef8f1;
+  color: #4d6858;
+  font-size: 24rpx;
+}
+
+.type-grid {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 18rpx;
+  margin-left: -8rpx;
+  margin-right: -8rpx;
+}
+
+.type-chip {
+  width: calc(50% - 16rpx);
+  margin: 8rpx;
+  padding: 18rpx 20rpx;
+  border-radius: 28rpx;
+}
+
+.type-chip-name {
+  display: block;
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.type-chip-code {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+}
+
+.hero-btn {
+  margin-top: 34rpx;
 }

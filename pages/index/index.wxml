@@ -1,18 +1,33 @@
-<view class="container text-center">
-  <view class="mt-60">
-    <text class="font-xl color-primary font-bold">校园SUSTI人格测试</text>
-    <text class="block mt-20 font-lg">测测你的校园专属人格</text>
+<view class="page-shell index-shell">
+  <view class="ambient ambient-one"></view>
+  <view class="ambient ambient-two"></view>
+  <view class="ambient ambient-three"></view>
+
+  <view class="hero-card card">
+    <view class="eyebrow">SUSTI CAMPUS LAB</view>
+    <view class="hero-title">你的SUSTI是？</view>
+    <view class="hero-desc">15 种校园原型，{{questionCount}} 道场景题。没有标准答案，只有更像你的生活方式。</view>
+
+    <view class="hero-meta">
+      <view class="meta-pill">预计 2 分钟</view>
+      <view class="meta-pill">可生成副人格</view>
+      <view class="meta-pill">仅供娱乐</view>
+    </view>
+
+    <view class="type-grid">
+      <view
+        class="type-chip"
+        wx:for="{{previewTypes}}"
+        wx:key="id"
+        style="background: {{item.surface}}; color: {{item.accent}};"
+      >
+        <text class="type-chip-name">{{item.name}}</text>
+        <text class="type-chip-code en-copy">{{item.code}}</text>
+      </view>
+    </view>
+
+    <button class="primary-btn hero-btn" bindtap="startTest">开始测试</button>
   </view>
 
-  <view class="mt-60">
-    <image src="/pages/img/cover.png" mode="widthFix" style="width: 400rpx; height: 300rpx;"></image>
-  </view>
-
-  <view class="mt-80">
-    <button class="btn-primary" bindtap="startTest">开始测试</button>
-  </view>
-
-  <view class="mt-60">
-    <text style="font-size: 24rpx; color: #666;">共12题 | 预计2分钟完成 | 纯属娱乐</text>
-  </view>
+  <view class="page-note">SUSTI 仅根据校园日常倾向轻量推测，不代表真实人格结论。</view>
 </view>

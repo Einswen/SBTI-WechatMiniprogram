@@ -1,45 +1,183 @@
-/* 人格图片样式 */
-image {
-  box-shadow: 0 8rpx 20rpx rgba(0,0,0,0.08);
+.result-shell {
+  padding-top: 32rpx;
+  padding-bottom: 72rpx;
 }
 
-.result-card {
-  background: #fff;
-  border-radius: 30rpx;
-  padding: 60rpx 40rpx;
-  box-shadow: 0 10rpx 30rpx rgba(0,0,0,0.05);
+.hero-result {
+  padding: 38rpx 30rpx 32rpx;
 }
 
-.type-name {
-  font-size: 44rpx;
-  font-weight: bold;
-  color: #333;
+.result-name {
+  margin-top: 16rpx;
+  font-size: 52rpx;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #1f2f28;
 }
 
-.type-code {
-  font-size: 32rpx;
-  color: #4096ff;
-  margin-top: 10rpx;
+.result-code {
+  margin-top: 12rpx;
+  font-size: 60rpx;
+  line-height: 1.08;
+}
+
+.result-image {
+  display: block;
+  width: 100%;
+  margin-top: 24rpx;
+  border-radius: 32rpx;
+}
+
+.result-quote {
+  margin-top: 20rpx;
+  font-size: 28rpx;
+  line-height: 1.8;
+  color: #5f756b;
+}
+
+.summary-card,
+.detail-card,
+.habit-card,
+.match-card {
+  margin-top: 24rpx;
+  padding: 32rpx 30rpx;
+}
+
+.summary-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.summary-label {
+  font-size: 24rpx;
+  color: #6c8076;
+}
+
+.summary-main {
+  margin-top: 8rpx;
+  padding-right: 20rpx;
+  font-size: 38rpx;
+  line-height: 1.42;
+  font-weight: 700;
+  color: #22322a;
+}
+
+.match-pill {
+  padding: 14rpx 18rpx;
+  border-radius: 24rpx;
+  font-size: 24rpx;
+  font-weight: 700;
+  text-align: center;
+}
+
+.hit-pill {
+  display: inline-block;
+  margin-top: 24rpx;
+  padding: 18rpx 24rpx;
+  border-radius: 999rpx;
+  background: #eef8f1;
+  color: #4a6758;
+  font-size: 26rpx;
   font-weight: 600;
 }
 
-.type-rare {
-  font-size: 26rpx;
-  color: #666;
-  margin-top: 8rpx;
-}
-
-.type-desc {
+.summary-desc {
+  margin-top: 24rpx;
   font-size: 28rpx;
-  color: #666;
-  line-height: 1.7;
+  line-height: 1.86;
+  color: #60766c;
 }
 
-.type-score {
-  font-size: 26rpx;
-  color: #999;
+.keyword-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 22rpx;
+  margin-left: -6rpx;
+  margin-right: -6rpx;
 }
 
-button {
-  width: 70%;
+.keyword-chip {
+  margin: 6rpx;
+  padding: 12rpx 18rpx;
+  border-radius: 999rpx;
+  background: #f4f8f5;
+  color: #4d6658;
+  font-size: 24rpx;
+}
+
+.echo-item {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 22rpx;
+}
+
+.echo-dot {
+  flex-shrink: 0;
+  width: 14rpx;
+  height: 14rpx;
+  margin-top: 14rpx;
+  border-radius: 50%;
+  background: #78c989;
+}
+
+.echo-text {
+  margin-left: 16rpx;
+  font-size: 27rpx;
+  line-height: 1.75;
+  color: #51685d;
+}
+
+.habit-item {
+  margin-top: 20rpx;
+  padding: 22rpx 24rpx;
+  border-radius: 24rpx;
+  background: #f6faf7;
+  font-size: 27rpx;
+  line-height: 1.75;
+  color: #4e655c;
+}
+
+.match-item {
+  margin-top: 24rpx;
+}
+
+.match-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.match-name {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #24352c;
+}
+
+.match-code {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #71857b;
+}
+
+.match-score {
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.match-track {
+  margin-top: 14rpx;
+  height: 12rpx;
+  background: #edf3ef;
+  border-radius: 999rpx;
+  overflow: hidden;
+}
+
+.match-fill {
+  height: 100%;
+  border-radius: 999rpx;
+}
+
+.result-btn {
+  margin-top: 30rpx;
 }

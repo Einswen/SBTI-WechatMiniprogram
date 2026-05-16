@@ -1,59 +1,117 @@
 page {
-  background-color: #f5fafe;
-  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: linear-gradient(180deg, #eef8f1 0%, #f7fbff 52%, #fffef8 100%);
+  color: #223229;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
 }
 
-.container {
-  padding: 20rpx;
+view,
+text,
+button,
+image {
   box-sizing: border-box;
-  min-height: 100vh;
 }
 
-.btn-primary {
-  background-color: #4096ff;
-  color: #fff;
-  border-radius: 50rpx;
-  font-size: 32rpx;
-  padding: 20rpx 60rpx;
+.page-shell {
+  position: relative;
+  min-height: 100vh;
+  padding: 36rpx 28rpx 52rpx;
+  overflow: hidden;
+}
+
+.card {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.94);
+  border: 2rpx solid rgba(216, 232, 223, 0.92);
+  border-radius: 40rpx;
+  box-shadow: 0 24rpx 60rpx rgba(76, 112, 88, 0.08);
+}
+
+.eyebrow {
+  font-size: 22rpx;
+  letter-spacing: 4rpx;
+  color: #6c8274;
+}
+
+.en-copy {
+  font-family: "Georgia", "Times New Roman", serif;
+  letter-spacing: 2rpx;
+}
+
+.primary-btn,
+.ghost-btn {
+  padding: 0;
+}
+
+.primary-btn::after,
+.ghost-btn::after {
   border: none;
 }
 
-.btn-primary:active {
-  background-color: #3080e8;
+.primary-btn {
+  height: 96rpx;
+  line-height: 96rpx;
+  border-radius: 999rpx;
+  background: linear-gradient(135deg, #74c686 0%, #4c9867 100%);
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: 600;
+  box-shadow: 0 18rpx 36rpx rgba(93, 167, 112, 0.22);
 }
 
-.text-center {
+.ghost-btn {
+  height: 84rpx;
+  line-height: 84rpx;
+  border-radius: 999rpx;
+  background: #f4fbf6;
+  color: #4b6858;
+  border: 2rpx solid #d7eadc;
+  font-size: 28rpx;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #24352c;
+}
+
+.page-note {
+  position: relative;
+  z-index: 2;
+  margin-top: 28rpx;
+  padding: 0 12rpx;
+  font-size: 24rpx;
+  line-height: 1.75;
+  color: #6f8277;
   text-align: center;
 }
 
-.mt-20 {
-  margin-top: 20rpx;
+.ambient {
+  position: absolute;
+  border-radius: 999rpx;
+  opacity: 0.82;
 }
 
-.mt-40 {
-  margin-top: 40rpx;
+.ambient-one {
+  top: -90rpx;
+  right: -40rpx;
+  width: 280rpx;
+  height: 280rpx;
+  background: rgba(166, 223, 181, 0.34);
 }
 
-.mt-60 {
-  margin-top: 60rpx;
+.ambient-two {
+  top: 380rpx;
+  left: -120rpx;
+  width: 300rpx;
+  height: 300rpx;
+  background: rgba(176, 217, 245, 0.26);
 }
 
-.mt-80 {
-  margin-top: 80rpx;
-}
-
-.font-bold {
-  font-weight: 600;
-}
-
-.font-lg {
-  font-size: 36rpx;
-}
-
-.font-xl {
-  font-size: 48rpx;
-}
-
-.color-primary {
-  color: #4096ff;
+.ambient-three {
+  right: -80rpx;
+  bottom: 140rpx;
+  width: 260rpx;
+  height: 260rpx;
+  background: rgba(255, 223, 170, 0.28);
 }
