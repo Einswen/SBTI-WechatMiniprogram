@@ -1,0 +1,59 @@
+page {
+  background-color: #f5fafe;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.container {
+  padding: 20rpx;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+.btn-primary {
+  background-color: #4096ff;
+  color: #fff;
+  border-radius: 50rpx;
+  font-size: 32rpx;
+  padding: 20rpx 60rpx;
+  border: none;
+}
+
+.btn-primary:active {
+  background-color: #3080e8;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt-20 {
+  margin-top: 20rpx;
+}
+
+.mt-40 {
+  margin-top: 40rpx;
+}
+
+.mt-60 {
+  margin-top: 60rpx;
+}
+
+.mt-80 {
+  margin-top: 80rpx;
+}
+
+.font-bold {
+  font-weight: 600;
+}
+
+.font-lg {
+  font-size: 36rpx;
+}
+
+.font-xl {
+  font-size: 48rpx;
+}
+
+.color-primary {
+  color: #4096ff;
+}

@@ -1,0 +1,45 @@
+/* 人格图片样式 */
+image {
+  box-shadow: 0 8rpx 20rpx rgba(0,0,0,0.08);
+}
+
+.result-card {
+  background: #fff;
+  border-radius: 30rpx;
+  padding: 60rpx 40rpx;
+  box-shadow: 0 10rpx 30rpx rgba(0,0,0,0.05);
+}
+
+.type-name {
+  font-size: 44rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.type-code {
+  font-size: 32rpx;
+  color: #4096ff;
+  margin-top: 10rpx;
+  font-weight: 600;
+}
+
+.type-rare {
+  font-size: 26rpx;
+  color: #666;
+  margin-top: 8rpx;
+}
+
+.type-desc {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.7;
+}
+
+.type-score {
+  font-size: 26rpx;
+  color: #999;
+}
+
+button {
+  width: 70%;
+}

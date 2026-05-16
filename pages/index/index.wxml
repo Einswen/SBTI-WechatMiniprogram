@@ -1,0 +1,18 @@
+<view class="container text-center">
+  <view class="mt-60">
+    <text class="font-xl color-primary font-bold">校园SUSTI人格测试</text>
+    <text class="block mt-20 font-lg">测测你的校园专属人格</text>
+  </view>
+
+  <view class="mt-60">
+    <image src="/pages/img/cover.png" mode="widthFix" style="width: 400rpx; height: 300rpx;"></image>
+  </view>
+
+  <view class="mt-80">
+    <button class="btn-primary" bindtap="startTest">开始测试</button>
+  </view>
+
+  <view class="mt-60">
+    <text style="font-size: 24rpx; color: #666;">共12题 | 预计2分钟完成 | 纯属娱乐</text>
+  </view>
+</view>

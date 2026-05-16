@@ -1,0 +1,33 @@
+<!--pages/test/test.wxml-->
+<view class="container">
+  <!-- 进度条 -->
+  <view class="progress-container mt-40">
+    <view class="progress-bar">
+      <view class="progress-fill" style="width: {{progress}}%;"></view>
+    </view>
+    <view class="progress-text">{{currentIndex}}/{{totalCount}}</view>
+  </view>
+
+  <!-- 题目区域 -->
+  <view class="question-container mt-60">
+    <text class="font-lg font-bold">{{currentQuestion.title}}</text>
+  </view>
+
+  <!-- 选项区域 -->
+  <view class="options-container mt-60">
+    <button 
+      class="option-btn" 
+      wx:for="{{currentQuestion.options}}" 
+      wx:key="index"
+      data-score="{{item.score}}"
+      bindtap="selectOption"
+    >
+      {{item.text}}
+    </button>
+  </view>
+
+  <!-- 跳过按钮 -->
+  <view class="mt-40 text-center">
+    <text class="skip-btn" bindtap="skipQuestion">跳过本题</text>
+  </view>
+</view>

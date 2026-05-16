@@ -1,0 +1,22 @@
+<view class="container text-center">
+  <view class="mt-60">
+    <text class="font-xl font-bold color-primary">你的SUSTI结果</text>
+  </view>
+
+  <!-- 人格图片展示 -->
+  <view class="mt-40">
+    <image src="{{result.img}}" mode="widthFix" style="width: 600rpx; border-radius: 20rpx;"></image>
+  </view>
+
+  <view class="result-card mt-40">
+    <view class="type-name">{{result.name}}</view>
+    <view class="type-code">{{result.code}}</view>
+    <view class="type-rare">{{result.rare}}</view>
+    <view class="type-desc mt-40">{{result.desc}}</view>
+    <view class="type-score mt-20">总分：{{result.score}}</view>
+  </view>
+
+  <view class="mt-80">
+    <button class="btn-primary" bindtap="restart">重新测试</button>
+  </view>
+</view>
